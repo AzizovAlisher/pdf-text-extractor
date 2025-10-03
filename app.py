@@ -13,7 +13,10 @@ from concurrent.futures import ThreadPoolExecutor
 import time
 
 # Configuration
-API_KEY = os.getenv("OPENROUTER_API_KEY", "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")
+API_KEY = os.getenv("OPENROUTER_API_KEY")
+if not API_KEY:
+    st.error("⚠️ API key not configured. Please set OPENROUTER_API_KEY in Streamlit secrets.")
+    st.stop()
 MODEL = "google/gemma-3-27b-it:free"
 
 def pdf_to_images(pdf_path):
