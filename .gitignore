@@ -6,6 +6,7 @@ __pycache__/
 .Python
 env/
 venv/
+.venv/
 ENV/
 build/
 develop-eggs/
@@ -43,6 +44,9 @@ temp/
 # Streamlit
 .streamlit/secrets.toml
 
-# Development notes
-CHANGES_SUMMARY.md
-PRODUCTION_READY.md
+# Gradio
+.gradio/
+
+# Environment
+.env
+.env.example
